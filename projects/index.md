@@ -26,6 +26,6 @@
 
 ## 2026-2학기 (2026.08–현재)
 
-- **[2026 Chip Master Project — 28 nm FD-SOI SPAD Co-Design](../chip-master/)** (차세대반도체 Chip Master Project · 2인 공동연구 · 진행 중) — 공통 SDE 기반 SPAD 연구에서 **B Track의 SProcess 공정·도핑 프로파일 보정**을 담당. Single-DNW 250조건의 한계를 분석하고 Dual/Triple-DNW와 PW Fixed/Mid/Deep 구성으로 연구를 확장. SVisualPy 평가 지표·DOE를 계속 개선하며 2026.10.21 기준 Triple-PW 18조건 결과를 분석하고 후속 18조건을 설계. **최종 SDevice 전기적 성능 검증은 진행 전.**
+- **[28 nm FD-SOI SPAD의 공정 모델링과 활성영역 ATP 개선](../chip-master/)** (공학지식및실무 · Chip Master Project · 개인 담당 연구) — SProcess에서 공통 SDE 기준 도핑을 재현하고, STI1 하부 정공 수송과 활성영역 전계를 분석했다. DNW Trim 비교군 중 HL에서 대표 활성 반경의 ATP가 가장 높았으며, 공통 깊이 180 nm에서 25.146%를 얻었다.
 
 <!-- ▼ 이후 학기가 추가되면 아래에 "## YYYY-N학기" 소제목을 만들고 같은 형식으로 이어붙입니다 ▼ -->

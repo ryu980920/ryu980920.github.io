@@ -14,7 +14,7 @@ layout: default
 
 | No. | Item | Period | Type | Link |
 | --- | --- | --- | --- | --- |
-| 1 | **2026 Chip Master Project — 28 nm FD-SOI SPAD Co-Design** | 2026.08–Present | Research · Team Project | [Project Page](chip-master/) |
+| 1 | **28 nm FD-SOI SPAD의 공정 모델링과 활성영역 ATP 개선** | 2026.08–2026.12 | Chip Master · 공정·전기 TCAD | [Project Page](chip-master/) |
 | 2 | FinFET pMOS Embedded SiGe S/D — Stress Transfer Efficiency & Process Design Window | 2026.07–2026.09 | Competition · Team Project | [Project Page](finfet-sige/) |
 | 3 | **TCAID: TCAD AI Manager — 자연어 기반 Sentaurus TCAD 연구 자동화** | 2026.07–2026.09 | Competition · Team Project | [Project Page](tcaid/) |
 | 4 | QCLAS 기반 반도체 플라즈마 식각 공정 진단 | 2026.07 | Conference Talk | [Presentation Page](qclas/) |
@@ -67,13 +67,13 @@ layout: default
 
 <div class="cards">
 <a class="card" href="chip-master/">
-<div class="card-thumb"><img src="chip-master/images/thumb.png" alt="Chip Master Project: 28 nm FD-SOI SPAD의 DNW implant 공정 도핑 분포" loading="lazy"></div>
-<div class="card-body">
-<div class="card-badges"><span class="badge badge-tag">IN PROGRESS</span><span class="badge badge-tag">Chip Master · 2인 연구</span></div>
-<div class="card-date">2026.08 — Present · 차세대반도체 Chip Master Project</div>
-<div class="card-title">28 nm FD-SOI SPAD — 940 nm dToF Co-Design</div>
-<div class="card-sub">공통 SPAD baseline → Single/Dual/Triple-DNW → PW 공정 보정 · 연구 진행 과정</div>
-</div>
+  <div class="card-thumb"><img src="chip-master/images/active-atp-thumb.webp" alt="DNW Trim 조건을 조정한 SPAD의 활성영역 ATP 분포" loading="lazy"></div>
+  <div class="card-body">
+    <div class="card-badges"><span class="badge badge-tag">Chip Master</span><span class="badge badge-tag">공정·전기 TCAD</span></div>
+    <div class="card-date">2026.08 — 2026.12 · 공학지식및실무</div>
+    <div class="card-title">28 nm FD-SOI SPAD의 공정 모델링과 활성영역 ATP 개선</div>
+    <div class="card-sub">SProcess 도핑 재현 · STI1 하부 정공 수송 분석 · DNW Trim 조건별 ATP 비교</div>
+  </div>
 </a>
 <a class="card" href="finfet-sige/">
 <div class="card-thumb"><img src="https://raw.githubusercontent.com/ryu980920/Share/main/analysis/figures/pres_tradeoff_overlay.png" alt="FinFET pMOS Embedded SiGe S/D design window"></div>
