@@ -67,12 +67,12 @@ layout: default
 
 <div class="cards">
 <a class="card" href="chip-master/">
-  <div class="card-thumb"><img src="chip-master/images/active-atp-thumb.webp" alt="DNW Trim 조건을 조정한 SPAD의 활성영역 ATP 분포" loading="lazy"></div>
+  <div class="card-thumb"><img src="chip-master/images/report-fig08.jpg" alt="최종 보고서 Fig. 8의 LL·HH·HL 활성영역 ATP 비교" style="object-fit:contain;background:#fff" loading="lazy"></div>
   <div class="card-body">
     <div class="card-badges"><span class="badge badge-tag">Chip Master</span><span class="badge badge-tag">공정·전기 TCAD</span></div>
     <div class="card-date">2026.08 — 2026.12 · 공학지식및실무</div>
     <div class="card-title">28 nm FD-SOI SPAD의 공정 모델링과 활성영역 ATP 개선</div>
-    <div class="card-sub">SProcess 도핑 재현 · STI1 하부 정공 수송 분석 · DNW Trim 조건별 ATP 비교</div>
+    <div class="card-sub">Single→Triple 웰 주입 설계 · SDE–P0 검증 · STI1 하부 수송과 활성영역 ATP 개선</div>
   </div>
 </a>
 <a class="card" href="finfet-sige/">
