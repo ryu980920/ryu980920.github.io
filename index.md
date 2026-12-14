@@ -22,6 +22,7 @@ layout: default
 | 6 | TCAD PMOS Process Conversion & Optimization | 2026.04–2026.05 | Project | [Project Page](tcad/) |
 | 7 | LAS 기반 반도체 공정 분석 주제 연구 (Team) | 2026.05–2026.06 | Team Project | [Project Page](las/) |
 | 8 | 웨어러블 헬스케어용 초저전력 SoC — 기업별 기술 비교 (Team) | 2026.04–2026.06 | Team Project | [Project Page](soc/) |
+| 9 | **16진수 손글씨 인식 — 데이터 분포 차이 분석과 모델 최적화** | 2026.10–2026.12 | 머신러닝 · 4인 팀 프로젝트 | [Project Page](machine-learning/) |
 
 ---
 
